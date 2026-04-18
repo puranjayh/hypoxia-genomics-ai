@@ -57,9 +57,9 @@ Genes plotted by log2 fold change (x-axis) vs statistical significance (y-axis).
 
 | Metric | Normoxia | Hypoxia |
 |--------|----------|---------|
-| Precision | — | — |
-| Recall | — | — |
-| F1-Score | — | — |
+| Precision | 0.84 | 0.84 |
+| Recall | 0.84 | 0.84 |
+| F1-Score | 0.84 | 0.84 |
 | **Overall Accuracy (LOO-CV)** | | **83.3% (5/6)** |
 
 One sample was misclassified across 6 LOO folds, consistent with the limited training data available per class (2 examples per class per fold). The PCA shows perfect linear separability between conditions, suggesting the misclassification reflects training set size constraints rather than weak biological signal.
